@@ -1,24 +1,29 @@
-# Delfin Portfolio
+# Delfin D | Portfolio
 
-Responsive personal portfolio website built with plain HTML, CSS, and JavaScript. No build step or dependencies required.
+My personal portfolio website, built with HTML, CSS and JavaScript. It shows my skills, projects and how to contact me.
 
+**Live site:** https://delfin-portfolio-nine.vercel.app
+
+## Sections
+
+- About me
+- Skills
+- Projects
+- Contact
+
+## Tech stack
+
+HTML5, CSS3, JavaScript (ES6). Deployed on Vercel.
 
 ## Run locally
-1. Extract the folder.
-2. Open `index.html` in your browser (or use VS Code Live Server).
 
-## Included sections
-- Intro / Open-to-work hero
-- About
-- Skills
-- Projects: TrendHub E-commerce, Vadivam Architects & Builders, Task Manager
-- Experience: Vintorix Private Limited
-- Contact links
+```bash
+git clone https://github.com/delfin-d/Delfin-Portfolio.git
+cd Delfin-Portfolio
+```
 
-## Before publishing, verify/edit
-- Confirm the email in the Contact section (`delfin.dev2207@gmail.com`) is the email you want public.
-- Update project links if you have newer live links or repositories.
-- Confirm the Vadivam website URL.
+Then open `index.html` in your browser. No installation is needed.
 
-## Publish
-Can be deployed as a static website on Vercel, Netlify, or GitHub Pages. Upload these files as the project root; no build command is needed.
+## Contact
+
+- LinkedIn: https://linkedin.com/in/delfin-d
